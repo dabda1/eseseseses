@@ -1,0 +1,527 @@
+@import url("https://fonts.googleapis.com/css2?family=Lalezar&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700&display=swap");
+
+:root {
+  --primary-color: #2a5bd7;
+  --primary-dark: #1a4abf;
+  --secondary-color: #f9a826;
+  --dark-color: #2d3748;
+  --light-color: #f7fafc;
+  --gray-color: #a0aec0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Tajawal", sans-serif;
+  background-color: #f8f9fa;
+  color: var(--dark-color);
+}
+
+/* Navbar styling */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 10vh;
+  max-width: 1366px;
+  margin: 0 auto;
+  padding: 0 5rem;
+  background-color: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+nav .logo {
+  display: flex;
+  font-size: 2rem;
+  align-items: center;
+}
+
+nav .logo i {
+  color: var(--primary-color);
+  padding-left: 0.75rem;
+}
+
+nav .bars-menu {
+  display: none;
+  cursor: pointer;
+}
+
+nav .logo h4 {
+  font-family: "Lalezar", cursive;
+  color: var(--primary-color);
+}
+
+nav .nav-items {
+  display: flex;
+  list-style-type: none;
+}
+
+nav .nav-items .nav-item {
+  padding: 0 1rem;
+}
+
+nav .nav-link {
+  text-decoration: none;
+  color: var(--dark-color);
+  font-size: 1.4rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+nav .nav-link:hover {
+  color: var(--primary-color);
+}
+
+/* Hero styling */
+.hero {
+  background: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+}
+
+.hero-section {
+  max-width: 1366px;
+  height: 90vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+  padding: 0 5rem;
+}
+
+.hero-section .content {
+  display: flex;
+  flex-direction: column;
+  max-width: 600px;
+}
+
+.hero-section .content h4 {
+  color: var(--primary-color);
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+}
+
+.hero-section .content h1 {
+  font-size: 2.6rem;
+  margin-bottom: 1rem;
+  line-height: 1.3;
+  color: var(--dark-color);
+}
+
+.hero-section .content p {
+  color: var(--dark-color);
+  font-size: 1.4rem;
+  line-height: 1.6;
+}
+
+.hero-section .content p span.primary {
+  color: var(--primary-color);
+  font-weight: bold;
+}
+
+.hero-section form {
+  display: flex;
+}
+
+.btn {
+  width: 10rem;
+  margin-top: 3rem;
+  border-radius: 0.5rem;
+  outline: none;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  background-color: var(--primary-color);
+  color: white;
+  font-size: 1.4rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.btn:hover {
+  background-color: var(--primary-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.btn a {
+  text-decoration: none;
+  color: #ffffff;
+}
+
+/* Features section */
+section.features {
+  padding: 5rem 0;
+  background-color: white;
+}
+
+section.features .features-section {
+  max-width: 1366px;
+  margin: 0 auto;
+  padding: 0 5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.features-section h4 {
+  color: var(--primary-color);
+  font-size: 1.8rem;
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+.features-section .qualities {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.features-section .qualities .quality {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--light-color);
+  padding: 2.5rem;
+  width: 22%;
+  min-width: 250px;
+  border-radius: 1rem;
+  margin: 1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.features-section .qualities .quality:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+.qualities .quality i {
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  margin-bottom: 1.5rem;
+}
+
+.qualities .quality h3 {
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+  color: var(--dark-color);
+}
+
+.qualities .quality p {
+  font-size: 1.2rem;
+  text-align: center;
+  color: var(--gray-color);
+  line-height: 1.6;
+}
+
+/* Phones section */
+.newest-phones {
+  padding: 5rem 0;
+  background-color: var(--light-color);
+}
+
+.newest-phones .phones-section {
+  max-width: 1366px;
+  margin: 0 auto;
+  padding: 0 5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.phones-section h4 {
+  color: var(--primary-color);
+  font-size: 1.8rem;
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+.phones-section .phones {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+  justify-content: center;
+}
+
+.phones .phone {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.phone:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+.phone img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 0.5rem;
+  margin-bottom: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.phone img:hover {
+  transform: scale(1.03);
+}
+
+.phone h3 {
+  font-size: 1.6rem;
+  color: var(--dark-color);
+  margin-top: 1rem;
+}
+
+.phones-section button {
+  width: 15rem;
+  margin: 3rem auto 1rem;
+  align-self: center;
+}
+
+/* About Developer Section */
+.about {
+  padding: 5rem 0;
+  background-color: white;
+}
+
+.about-section {
+  max-width: 1366px;
+  margin: 0 auto;
+  padding: 0 5rem;
+}
+
+.about-section h4 {
+  color: var(--primary-color);
+  font-size: 1.8rem;
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+.developer-card {
+  display: flex;
+  background-color: var(--light-color);
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.developer-image {
+  width: 40%;
+}
+
+.developer-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.developer-info {
+  width: 60%;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.developer-info h3 {
+  font-size: 2rem;
+  color: var(--dark-color);
+  margin-bottom: 1rem;
+}
+
+.developer-info .english-name {
+  color: var(--primary-color);
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.developer-info p {
+  font-size: 1.2rem;
+  color: var(--gray-color);
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.developer-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.developer-skills span {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 2rem;
+  font-size: 0.9rem;
+}
+
+/* Footer */
+footer {
+  background-color: var(--dark-color);
+  color: white;
+  padding: 3rem 0;
+}
+
+.footer-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 1366px;
+  margin: 0 auto;
+  padding: 0 5rem;
+}
+
+.footer-section p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  color: var(--gray-color);
+}
+
+.footer-section .socials {
+  margin-bottom: 1rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.footer-section .socials a {
+  color: white;
+  font-size: 1.6rem;
+  transition: all 0.3s ease;
+}
+
+.footer-section .socials a:hover {
+  color: var(--secondary-color);
+  transform: translateY(-3px);
+}
+
+/* Responsive Design */
+@media (max-width: 1300px) {
+  * {
+    font-size: 95%;
+  }
+}
+
+@media (max-width: 1175px) {
+  * {
+    font-size: 90%;
+  }
+}
+
+@media (max-width: 1000px) {
+  * {
+    text-align: center;
+  }
+  
+  nav {
+    padding: 0 2rem;
+  }
+  
+  .hero-section {
+    padding: 2rem;
+    height: auto;
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+  
+  .hero-section .content {
+    align-items: center;
+    margin-top: 2rem;
+  }
+  
+  .hero-section .hero-image {
+    margin-top: 2rem;
+  }
+  
+  .hero-section .hero-image img {
+    max-width: 80%;
+  }
+  
+  .features-section .qualities {
+    justify-content: center;
+  }
+  
+  .developer-card {
+    flex-direction: column;
+  }
+  
+  .developer-image, 
+  .developer-info {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section .content h1 {
+    font-size: 2rem;
+  }
+  
+  .features-section .qualities .quality {
+    width: 45%;
+    min-width: 200px;
+  }
+  
+  nav .bars-menu {
+    display: block;
+    font-size: 1.8rem;
+  }
+  
+  nav .nav-items {
+    position: absolute;
+    left: 0;
+    top: 10vh;
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: var(--primary-color);
+    padding: 2rem 0;
+    z-index: 1000;
+  }
+  
+  nav .nav-items .nav-item {
+    margin: 1rem 0;
+    text-align: center;
+  }
+  
+  nav .nav-items .nav-item a {
+    color: white;
+    font-size: 1.4rem;
+  }
+  
+  nav .nav-items.active {
+    display: flex;
+  }
+}
+
+@media (max-width: 480px) {
+  .features-section .qualities .quality {
+    width: 100%;
+  }
+  
+  .hero-section,
+  .features-section,
+  .phones-section,
+  .about-section {
+    padding: 0 1.5rem;
+  }
+  
+  .hero-section .content h1 {
+    font-size: 1.8rem;
+  }
+  
+  .developer-info h3 {
+    font-size: 1.5rem;
+  }
+}
